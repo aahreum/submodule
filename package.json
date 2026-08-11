@@ -1,0 +1,38 @@
+{
+  "name": "@main-submodule/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared React components, utilities, and pages for main-submodule applications.",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.js",
+    "./components": "./src/components/index.js",
+    "./utils": "./src/utils/index.js",
+    "./pages": "./src/pages/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^10.8.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "globals": "^17.7.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
