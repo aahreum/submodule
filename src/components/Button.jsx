@@ -7,7 +7,7 @@ export function Button({
   children,
   className = '',
   disabled = false,
-  type = 'button',
+  type = 'submit',
   variant = 'primary',
   ...props
 }) {
