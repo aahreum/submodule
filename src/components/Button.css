@@ -11,7 +11,10 @@
   font-weight: 600;
   line-height: 1.25;
   cursor: pointer;
-  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
 }
 
 .shared-button:focus-visible {
@@ -25,7 +28,7 @@
 }
 
 .shared-button--primary {
-  background: #2563eb;
+  background: red;
   color: #fff;
 }
 
