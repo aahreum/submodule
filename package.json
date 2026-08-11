@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "description": "Shared React components, utilities, and pages for main-submodule applications.",
-  "sideEffects": false,
+  "sideEffects": [
+    "**/*.css"
+  ],
   "exports": {
     ".": "./src/index.js",
     "./components": "./src/components/index.js",

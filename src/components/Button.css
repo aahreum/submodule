@@ -1,0 +1,44 @@
+.shared-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.625rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.shared-button:focus-visible {
+  outline: 3px solid color-mix(in srgb, currentColor 35%, transparent);
+  outline-offset: 2px;
+}
+
+.shared-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.shared-button--primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.shared-button--primary:not(:disabled):hover {
+  background: #1d4ed8;
+}
+
+.shared-button--secondary {
+  border-color: #cbd5e1;
+  background: #fff;
+  color: #1e293b;
+}
+
+.shared-button--secondary:not(:disabled):hover {
+  background: #f8fafc;
+}
